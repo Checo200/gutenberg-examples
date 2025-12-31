@@ -17,8 +17,8 @@
 	},
 	"devDependencies": {
 		"@wordpress/components": "^9.2.1",
-		"@wordpress/scripts": "^7.1.1",
-		"lerna": "^3.20.2"
+		"@wordpress/scripts": "^31.2.0",
+		"lerna": "^9.0.3"
 	},
 	"scripts": {
 		"build": "lerna run build",
